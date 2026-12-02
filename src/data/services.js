@@ -1,10 +1,3 @@
-export const ROLE_CHIPS = [
-  'Deans of Nursing',
-  'Program Chairs',
-  'Directors',
-  'Nursing Faculty',
-];
-
 export const PARTNER_MODELS = [
   {
     id: 'retained',

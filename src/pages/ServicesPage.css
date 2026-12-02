@@ -2,36 +2,6 @@
   padding: 8px 20px 0;
 }
 
-.services-chips {
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  padding: 18px 20px 0;
-}
-
-.services-chip {
-  flex: none;
-  height: 36px;
-  padding: 0 14px;
-  border: none;
-  border-radius: var(--radius-pill);
-  background: var(--card);
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 600;
-  display: inline-flex;
-  align-items: center;
-  cursor: pointer;
-  box-shadow: 0 2px 8px rgba(15, 42, 92, 0.06);
-  transition: background var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
-}
-
-.services-chip--primary {
-  background: var(--navy);
-  color: #FFFFFF;
-  box-shadow: none;
-}
-
 .services-accordion {
   padding: 26px 20px 0;
   display: flex;

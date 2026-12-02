@@ -4,15 +4,14 @@ import { UserCheck } from 'lucide-react';
 import { SectionHeading } from '../components/SectionHeading';
 import { AccordionItem } from '../components/AccordionItem';
 import { StatCard } from '../components/StatCard';
-import { ROLE_CHIPS, PARTNER_MODELS, SERVICE_STATS } from '../data/services';
+import { PARTNER_MODELS, SERVICE_STATS } from '../data/services';
 import './ServicesPage.css';
 
 /**
- * Services screen with role chips, single-open partnership accordion,
+ * Services screen with single-open partnership accordion,
  * passive-market callout, stat tiles, and navigation CTAs.
  */
 export function ServicesPage() {
-  const [activeRole, setActiveRole] = useState(ROLE_CHIPS[0]);
   const [openId, setOpenId] = useState(PARTNER_MODELS[0].id);
 
   const handleToggle = (id) => {
@@ -28,23 +27,6 @@ export function ServicesPage() {
           title="Search built for academic nursing"
           subtitle="Nursing leaders and faculty for public, private, non-profit and for-profit institutions nationwide."
         />
-      </div>
-
-      <div className="services-chips no-scrollbar" role="group" aria-label="Roles we place">
-        {ROLE_CHIPS.map((chip) => {
-          const isActive = activeRole === chip;
-          return (
-            <button
-              key={chip}
-              type="button"
-              aria-pressed={isActive}
-              onClick={() => setActiveRole(chip)}
-              className={`services-chip${isActive ? ' services-chip--primary' : ''}`}
-            >
-              {chip}
-            </button>
-          );
-        })}
       </div>
 
       <div className="services-accordion">
