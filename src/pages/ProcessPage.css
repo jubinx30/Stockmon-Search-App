@@ -1,0 +1,241 @@
+.process-intro {
+  padding: 8px 20px 0;
+}
+
+.process-tabs {
+  margin: 18px 20px 0;
+}
+
+.process-summary-wrap {
+  padding: 14px 20px 0;
+}
+
+.process-summary {
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+  color: #FFFFFF;
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.process-summary__circle {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 75px;
+  background: var(--navy-2);
+  top: -60px;
+  right: -40px;
+}
+
+.process-summary__meta {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.process-summary__phase {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--amber);
+  letter-spacing: 0.4px;
+}
+
+.process-summary__count {
+  font-size: 12px;
+  font-weight: 600;
+  color: #B9C6DE;
+}
+
+.process-summary__title {
+  position: relative;
+  margin: 0;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: -0.3px;
+}
+
+.process-summary__intro {
+  position: relative;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #C6D1E5;
+}
+
+.process-summary__track {
+  position: relative;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.16);
+  margin-top: 4px;
+  overflow: hidden;
+}
+
+.process-summary__bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--amber);
+  transition: width var(--transition-fast);
+}
+
+.process-timeline {
+  padding: 18px 20px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.process-step {
+  display: flex;
+  gap: 14px;
+}
+
+.process-step__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 32px;
+  flex: none;
+}
+
+.process-step__num {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 2px solid var(--navy);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.process-step__line {
+  flex: 1;
+  width: 2px;
+  background: #D3DBE8;
+  min-height: 14px;
+}
+
+.process-step__card {
+  flex: 1;
+  background: var(--card);
+  border-radius: 18px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 4px 14px rgba(15, 42, 92, 0.05);
+}
+
+.process-step__title {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.process-step__body {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.process-nav {
+  padding: 4px 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.process-nav__back {
+  flex: 1;
+  height: 52px;
+  border-radius: var(--radius-btn);
+  border: 0;
+  background: var(--card);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(15, 42, 92, 0.08);
+}
+
+.process-nav__next {
+  flex: 1.4;
+  height: 52px;
+  border-radius: var(--radius-btn);
+  border: 0;
+  background: var(--navy);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.process-nav__cta {
+  flex: 1.4;
+  height: 52px;
+  border-radius: var(--radius-btn);
+  background: var(--amber);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.process-nav__cta:hover {
+  color: var(--navy);
+}
+
+.process-guarantee-wrap {
+  padding: 18px 20px 8px;
+}
+
+.process-guarantee {
+  background: var(--green-tint);
+  border-radius: 22px;
+  padding: 18px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.process-guarantee__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-btn);
+  background: var(--green);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.process-guarantee__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.process-guarantee__title {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.process-guarantee__body {
+  font-size: 13px;
+  color: #2E4A3E;
+  line-height: 1.45;
+}

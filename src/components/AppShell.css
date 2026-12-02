@@ -1,0 +1,43 @@
+.app-viewport {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.phone-frame {
+  width: 390px;
+  height: 844px;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 40px;
+  box-shadow: 0 24px 64px rgba(15, 42, 92, 0.18);
+}
+
+.scroll-container {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  padding-bottom: 116px;
+}
+
+.scroll-container--with-header {
+  padding-top: 108px;
+}
+
+@media (max-width: 480px) {
+  .app-viewport {
+    padding: 0;
+    background: var(--bg);
+  }
+
+  .phone-frame {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}

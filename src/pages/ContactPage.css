@@ -1,0 +1,231 @@
+.contact-intro {
+  padding: 8px 20px 0;
+}
+
+.contact-quick {
+  padding: 18px 20px 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.contact-quick__btn {
+  height: 88px;
+  border-radius: 22px;
+  background: var(--card);
+  color: var(--navy);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-quick__btn--primary {
+  background: var(--navy);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-navy);
+}
+
+.contact-quick__btn--primary:hover {
+  color: #FFFFFF;
+}
+
+.contact-details-wrap {
+  padding: 12px 20px 0;
+}
+
+.contact-details {
+  background: var(--card);
+  border-radius: 22px;
+  padding: 6px 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-details__row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-details__row:last-child {
+  border-bottom: 0;
+}
+
+.contact-details__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.contact-details__meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-details__label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.contact-details__value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.contact-form-wrap {
+  padding: 22px 20px 8px;
+}
+
+.contact-form-card {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.contact-input {
+  width: 100%;
+  height: 50px;
+  border: 1.5px solid #E1E6EF;
+  border-radius: 14px;
+  background: #F7F9FC;
+  padding: 0 14px;
+  font-size: 15px;
+  color: var(--text);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.contact-input::placeholder {
+  color: #6B7588;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: var(--blue);
+  background: var(--card);
+  box-shadow: 0 0 0 4px rgba(39, 83, 168, 0.12);
+}
+
+.contact-input--error {
+  border-color: var(--red);
+  background: #FFF9F9;
+}
+
+.contact-textarea {
+  height: 100px;
+  padding: 13px 14px;
+  resize: none;
+}
+
+.contact-error {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--red);
+}
+
+.contact-submit {
+  height: 54px;
+  border: 0;
+  border-radius: var(--radius-btn);
+  background: var(--navy);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.contact-note {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.contact-thanks {
+  background: var(--card);
+  border-radius: var(--radius-card);
+  padding: 32px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-thanks__outer {
+  width: 76px;
+  height: 76px;
+  border-radius: 38px;
+  background: var(--green-tint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-thanks__inner {
+  width: 54px;
+  height: 54px;
+  border-radius: 27px;
+  background: var(--green);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-thanks__title {
+  margin: 0;
+  font-weight: 800;
+  font-size: 22px;
+}
+
+.contact-thanks__body {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.contact-thanks__reset {
+  margin-top: 6px;
+  height: 48px;
+  padding: 0 24px;
+  border-radius: var(--radius-btn);
+  border: 0;
+  background: var(--bg);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}

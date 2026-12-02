@@ -1,0 +1,50 @@
+.notif-bell {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.notif-bell:active {
+  transform: scale(0.96);
+}
+
+.notif-bell--light {
+  border: 0;
+  background: var(--card);
+  box-shadow: 0 4px 14px rgba(15, 42, 92, 0.1);
+  color: var(--navy);
+}
+
+.notif-bell--dark {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+}
+
+.notif-bell__badge {
+  position: absolute;
+  top: 4px;
+  right: 3px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: var(--red);
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--card);
+}
+
+.notif-bell--dark .notif-bell__badge {
+  border-color: var(--navy);
+}
