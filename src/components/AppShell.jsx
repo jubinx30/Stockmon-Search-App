@@ -1,13 +1,14 @@
 import { useEffect, useRef } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
+import { DeviceWrapper } from './DeviceWrapper';
 import { Header } from './Header';
 import { TabBar } from './TabBar';
 import { NotificationPanel } from './NotificationPanel';
 import './AppShell.css';
 
 /**
- * Mobile-first 390x844 phone shell containing header, scrollable page outlet,
- * floating bottom tab bar, and global notification dialog.
+ * Mobile-first shell containing header, scrollable page outlet,
+ * floating bottom tab bar, and global notification dialog inside DeviceWrapper.
  */
 export function AppShell() {
   const { pathname } = useLocation();
@@ -21,7 +22,7 @@ export function AppShell() {
   }, [pathname]);
 
   return (
-    <div className="app-viewport">
+    <DeviceWrapper>
       <div className="phone-frame">
         {!isHome && <Header />}
         <main
@@ -35,6 +36,6 @@ export function AppShell() {
         <TabBar />
         <NotificationPanel />
       </div>
-    </div>
+    </DeviceWrapper>
   );
 }

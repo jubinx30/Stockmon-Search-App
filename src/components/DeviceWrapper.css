@@ -1,0 +1,117 @@
+.device-viewport {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(15, 42, 92, 0.08), transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(242, 181, 68, 0.12), transparent 45%),
+    #E7EBF2;
+}
+
+.device-chassis {
+  position: relative;
+  padding: 12px;
+  border-radius: 52px;
+  background: linear-gradient(145deg, #1E293B, #0F172A);
+  box-shadow:
+    0 32px 72px rgba(15, 42, 92, 0.28),
+    0 8px 24px rgba(15, 23, 42, 0.2),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.12);
+}
+
+.device-chassis__btn {
+  position: absolute;
+  width: 3px;
+  background: #273449;
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.device-chassis__btn--mute {
+  left: -3px;
+  top: 112px;
+  height: 28px;
+}
+
+.device-chassis__btn--vol-up {
+  left: -3px;
+  top: 158px;
+  height: 48px;
+}
+
+.device-chassis__btn--vol-down {
+  left: -3px;
+  top: 218px;
+  height: 48px;
+}
+
+.device-chassis__btn--power {
+  right: -3px;
+  top: 176px;
+  height: 68px;
+}
+
+.device-screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  border-radius: 40px;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.device-island {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 112px;
+  height: 28px;
+  border-radius: 14px;
+  background: #0B101B;
+  z-index: 30;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+.device-home-indicator {
+  position: absolute;
+  bottom: 7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 130px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(15, 27, 45, 0.25);
+  z-index: 30;
+  pointer-events: none;
+}
+
+@media (max-width: 480px) {
+  .device-viewport {
+    padding: 0;
+    background: var(--bg);
+  }
+
+  .device-chassis {
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .device-chassis__btn,
+  .device-island,
+  .device-home-indicator {
+    display: none;
+  }
+
+  .device-screen {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+  }
+}
