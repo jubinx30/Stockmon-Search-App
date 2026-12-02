@@ -58,7 +58,13 @@
   align-items: center;
   justify-content: center;
   text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
   transition: color var(--transition-fast);
+}
+
+.tab-bar__item:focus:not(:focus-visible) {
+  outline: none;
 }
 
 .tab-bar__item:hover {
