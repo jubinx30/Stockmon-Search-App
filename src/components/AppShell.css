@@ -11,11 +11,46 @@
   position: absolute;
   inset: 0;
   overflow-y: auto;
+  overflow-x: hidden;
   padding-bottom: 116px;
 }
 
 .scroll-container--with-header {
   padding-top: 108px;
+}
+
+.page-slide {
+  will-change: transform, opacity;
+}
+
+.page-slide--forward {
+  animation: page-slide-forward 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.page-slide--backward {
+  animation: page-slide-backward 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes page-slide-forward {
+  from {
+    opacity: 0.7;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes page-slide-backward {
+  from {
+    opacity: 0.7;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 @media (max-width: 540px) {
