@@ -15,7 +15,9 @@ const TABS = [
  */
 export function TabBar() {
   return (
-    <nav aria-label="Main" className="tab-bar">
+    <>
+      <div aria-hidden="true" className="tab-bar-scrim" />
+      <nav aria-label="Main" className="tab-bar">
       {TABS.map(({ to, label, Icon }) => (
         <NavLink
           key={to}
@@ -38,6 +40,7 @@ export function TabBar() {
           )}
         </NavLink>
       ))}
-    </nav>
+      </nav>
+    </>
   );
 }

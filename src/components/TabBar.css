@@ -1,3 +1,19 @@
+.tab-bar-scrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 112px;
+  z-index: 9;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(220, 227, 238, 0.92) 0%,
+    rgba(244, 246, 250, 0.65) 45%,
+    rgba(244, 246, 250, 0) 100%
+  );
+}
+
 .tab-bar {
   position: absolute;
   left: 16px;
