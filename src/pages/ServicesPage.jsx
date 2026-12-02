@@ -12,6 +12,7 @@ import './ServicesPage.css';
  * passive-market callout, stat tiles, and navigation CTAs.
  */
 export function ServicesPage() {
+  const [activeRole, setActiveRole] = useState(ROLE_CHIPS[0]);
   const [openId, setOpenId] = useState(PARTNER_MODELS[0].id);
 
   const handleToggle = (id) => {
@@ -29,15 +30,21 @@ export function ServicesPage() {
         />
       </div>
 
-      <div className="services-chips no-scrollbar">
-        {ROLE_CHIPS.map((chip, index) => (
-          <span
-            key={chip}
-            className={`services-chip${index === 0 ? ' services-chip--primary' : ''}`}
-          >
-            {chip}
-          </span>
-        ))}
+      <div className="services-chips no-scrollbar" role="group" aria-label="Roles we place">
+        {ROLE_CHIPS.map((chip) => {
+          const isActive = activeRole === chip;
+          return (
+            <button
+              key={chip}
+              type="button"
+              aria-pressed={isActive}
+              onClick={() => setActiveRole(chip)}
+              className={`services-chip${isActive ? ' services-chip--primary' : ''}`}
+            >
+              {chip}
+            </button>
+          );
+        })}
       </div>
 
       <div className="services-accordion">
