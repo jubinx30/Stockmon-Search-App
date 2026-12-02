@@ -17,3 +17,13 @@
 .scroll-container--with-header {
   padding-top: 108px;
 }
+
+@media (max-width: 540px) {
+  .scroll-container {
+    padding-bottom: calc(104px + env(safe-area-inset-bottom));
+  }
+
+  .scroll-container--with-header {
+    padding-top: calc(76px + env(safe-area-inset-top));
+  }
+}

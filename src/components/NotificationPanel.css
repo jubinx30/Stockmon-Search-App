@@ -133,3 +133,9 @@
     transform: translateY(0);
   }
 }
+
+@media (max-width: 540px) {
+  .notif-dialog {
+    top: calc(74px + env(safe-area-inset-top));
+  }
+}

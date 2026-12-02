@@ -40,3 +40,9 @@
   font-size: 16px;
   color: var(--text);
 }
+
+@media (max-width: 540px) {
+  .app-header {
+    padding: max(16px, calc(env(safe-area-inset-top) + 10px)) 20px 12px;
+  }
+}
